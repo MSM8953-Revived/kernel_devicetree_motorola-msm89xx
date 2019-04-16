@@ -12,6 +12,10 @@
 	qcom,mdss-pref-prim-intf = "dsi";
 };
 
+&wled {
+	qcom,wled-stepper-en;
+};
+
 /* Aljeter-specific configuration */
 
 #include "dsi-panel/dsi-panel-mot-tianma-570-hd-video.dtsi"
