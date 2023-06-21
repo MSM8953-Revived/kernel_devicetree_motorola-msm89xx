@@ -1,0 +1,10 @@
+&venus_mem {
+	size = <0 0x1000000>;
+};
+
+&qcom_seecom {
+	qcom,appsbl-qseecom-support;
+};
+
+&soc {
+};
