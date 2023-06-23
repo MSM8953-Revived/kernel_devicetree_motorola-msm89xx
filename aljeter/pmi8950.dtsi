@@ -35,6 +35,12 @@
 	};
 };
 
+#ifdef CONFIG_MSM_BCL_PERIPHERAL_CTL_LEGACY
+&bcl_sensor {
+	compatible = "qcom,msm-bcl-legacy";
+};
+#endif
+
 /* Aljeter-specific configuration */
 
 &spmi_bus {

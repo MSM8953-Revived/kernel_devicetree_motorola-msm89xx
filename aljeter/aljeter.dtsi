@@ -10,7 +10,7 @@
  * GNU General Public License for more details.
  */
 
-#include "qcom/msm-pmi8950.dtsi"
+#include "qcom/pmi8950.dtsi"
 
 #include "carrier-channel-ids.dtsi"
 #include "dsi-panel/dsi-panel-mot-dummy-qhd-video.dtsi"
