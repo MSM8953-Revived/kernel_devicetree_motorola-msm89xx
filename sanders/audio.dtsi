@@ -24,6 +24,13 @@
 		regulator-always-on;
 	};
 
+	cdc_cs35l35_mclk: cdc_cs35l35_mi2s_gpios {
+		compatible = "qcom,msm-cdc-pinctrl";
+		pinctrl-names = "aud_active", "aud_sleep";
+		pinctrl-0 = <&cs35l35_mclk_on>;
+		pinctrl-1 = <&cs35l35_mclk_off>;
+	};
+
 	sound {
 		status = "okay";
 		compatible = "qcom,msm8952-audio-codec";
@@ -33,6 +40,7 @@
 		qcom,msm-micbias1-ext-cap;
 		qcom,msm-hs-micbias-type = "internal";
 		qcom,msm-ext-pa = "quinary";
+		qcom,cs35l35-gpios = <&cdc_cs35l35_mclk>;
 		qcom,audio-routing =
 			"RX_BIAS", "MCLK",
 			"INT_LDO_H", "MCLK",
