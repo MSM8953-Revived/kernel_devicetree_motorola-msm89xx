@@ -18,16 +18,17 @@
 
 #include "qcom/msm8953-pinctrl.dtsi"
 
-#include "../common/common.dtsi"
-
 /* Custom */
 
+#include "android.dtsi"
 #include "audio.dtsi"
 #include "battery.dtsi"
 #include "bus.dtsi"
 #include "camera.dtsi"
+#include "carrier-channel-ids.dtsi"
 #include "display.dtsi"
 #include "fingerprint.dtsi"
+#include "include/moto-mem-reserve.h"
 #include "misc.dtsi"
 #include "nfc.dtsi"
 #include "pinctrl.dtsi"
@@ -36,6 +37,7 @@
 #include "regulator.dtsi"
 #include "reserved-memory.dtsi"
 #include "sensor.dtsi"
+#include "soc.dtsi"
 #include "storage.dtsi"
 #include "touchscreen.dtsi"
 #include "thermal.dtsi"
