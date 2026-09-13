@@ -73,6 +73,8 @@
 
 	/delete-node/ eldo2;
 	/delete-node/ uart@78b0000;
+	/delete-node/ adv_vreg;
+	/delete-node/ adv7533@39;
 
 	gpio_keys {
 		compatible = "gpio-keys";
@@ -96,8 +98,4 @@
 	status = "ok";
 	pinctrl-names = "default";
 	pinctrl-0 = <&uart_console_active>;
-};
-
-&i2c_2 {
-        /delete-node/ adv7533@39;
 };
