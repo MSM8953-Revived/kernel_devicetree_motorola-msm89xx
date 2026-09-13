@@ -4,6 +4,10 @@
 /delete-node/ &wsa881x_analog_clk_gpio;
 /delete-node/ &wsa881x_analog_reset_gpio;
 
+&int_codec {
+	/delete-property/ qcom,cdc-us-eu-gpios;
+};
+
 &soc {
 	alsa_to_h2w {
 		compatible = "mmi,alsa-to-h2w";
@@ -11,6 +15,7 @@
 
 	/delete-node/ sound-9335;
 	/delete-node/ wsa881x_analog_vi_gpio;
+	/delete-node/ msm_cdc_pinctrl_us_euro_sw;
 
 	dummy_vreg: dummy_vreg {
 		compatible = "regulator-fixed";
