@@ -28,6 +28,7 @@
 		dmas = <&dma_blsp2 4 64 0x20000020 0x20>,
 			<&dma_blsp2 5 32 0x20000020 0x20>;
 		dma-names = "tx", "rx";
+		qcom,disable-dma;
 	};
 
 	i2c_7: i2c@7af7000 { /* BLSP2 QUP1 */
@@ -53,6 +54,7 @@
 		dmas = <&dma_blsp2 8 64 0x20000020 0x20>,
 			<&dma_blsp2 9 32 0x20000020 0x20>;
 		dma-names = "tx", "rx";
+		qcom,disable-dma;
 	};
 };
 

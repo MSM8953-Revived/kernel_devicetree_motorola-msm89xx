@@ -37,6 +37,7 @@
 		dmas = <&dma_blsp1 8 64 0x20000020 0x20>,
 			<&dma_blsp1 9 32 0x20000020 0x20>;
 		dma-names = "tx", "rx";
+		qcom,disable-dma;
 	};
 
 	spi_8: spi@7af8000 { /* BLSP2 QUP3 */
