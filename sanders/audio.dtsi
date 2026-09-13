@@ -1,3 +1,9 @@
+/*These nodes are not used and cause pin conflicts*/
+/delete-node/ &wsa881x_i2c_45;
+/delete-node/ &wsa881x_i2c_f;
+/delete-node/ &wsa881x_analog_clk_gpio;
+/delete-node/ &wsa881x_analog_reset_gpio;
+
 &soc {
 	alsa_to_h2w {
 		compatible = "mmi,alsa-to-h2w";
@@ -5,8 +11,6 @@
 
 	/delete-node/ sound-9335;
 	/delete-node/ wsa881x_analog_vi_gpio;
-	/delete-node/ wsa881x_analog_clk_gpio;
-	/delete-node/ wsa881x_analog_reset_gpio;
 
 	dummy_vreg: dummy_vreg {
 		compatible = "regulator-fixed";
