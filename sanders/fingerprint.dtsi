@@ -17,6 +17,8 @@
 };
 
 &tlmm {
+	gpio-reserved-ranges = <96 4>;
+
 	fps: fps {
 		ldo_en_active: ldo_en_active {
 			/* LDO ENABLE */
