@@ -12,6 +12,7 @@
 
 &i2c_3 {
 	status = "ok";
+	qcom,disable-dma;
 
 	novatek@62 {
 		compatible = "novatek,NVT-ts";
