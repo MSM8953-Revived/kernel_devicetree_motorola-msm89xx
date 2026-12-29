@@ -10,7 +10,7 @@
  * GNU General Public License for more details.
  */
 
-&tlmm{
+&tlmm {
 	nfc_irq_default: nfc_irq_default {
 		config {
 			 pins = "gpio17";
@@ -33,26 +33,6 @@
 			  drive-strength = <2>;
 			  bias-pull-down;
 			  output-low;
-		};
-	};
-
-	i2c_1 {
-		i2c_1_active: i2c_1_active {
-			i2c_1 {
-				pins = "gpio2", "gpio3";
-				function = "blsp_i2c1";
-				drive-strength = <2>;
-				bias-disable;
-			};
-		};
-
-		i2c_1_sleep: i2c_1_sleep {
-			i2c_1 {
-				pins = "gpio2", "gpio3";
-				function = "blsp_i2c1";
-				drive-strength = <2>;
-				bias-disable;
-			};
 		};
 	};
 
@@ -270,6 +250,21 @@
 				"gpio137", "gpio138";
 				drive-strength = <2>;
 				bias-pull-down;
+			};
+		};
+	};
+
+	/delete-node/ tlmm_gpio_key;
+	tlmm_gpio_key {
+		gpio_key: gpio_key {
+			mux {
+				pins = "gpio85";
+				function = "gpio";
+			};
+			config {
+				pins = "gpio85";
+				drive-strength = <2>;
+				bias-pull-up;
 			};
 		};
 	};
