@@ -33,6 +33,7 @@
 #include "pinctrl.dtsi"
 #include "pmi8950.dtsi"
 #include "regulator.dtsi"
+#include "reserved-memory.dtsi"
 #include "sensor.dtsi"
 #include "soc.dtsi"
 #include "storage.dtsi"
