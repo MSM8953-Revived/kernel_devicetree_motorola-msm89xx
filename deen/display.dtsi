@@ -29,6 +29,7 @@
 		};
 
 		config {
+			/delete-property/ output-high;
 			pins = "gpio61";
 		};
 	};
@@ -47,15 +48,12 @@
 
 &mdss_mdp {
 	qcom,mdss-pref-prim-intf = "dsi";
-
-	mot_dba_panel: qcom,mdss_dsi_mot_dba_panel{
-		#include "dsi-panel-mot-mod-fwvga-video-common.dtsi"
-	};
 };
 
 &mdss_dsi {
 	hw-config = "dual_dsi";
 };
+
 
 &mdss_dsi0 {
 	pinctrl-names = "mdss_default", "mdss_sleep";
@@ -63,6 +61,7 @@
 	pinctrl-1 = <&mdss_dsi_suspend>;
 
 	qcom,dsi-pref-prim-pan = <&mot_tianma_586_720p_vid_v0>;
+	qcom,display-id = "primary";
 
 	/delete-property/ vdd-supply;
 	vddio_disp-supply = <&pm8953_l6>;
@@ -81,10 +80,6 @@
 	/delete-property/ qcom,dsi-pll-ssc-mode;
 };
 
-&mot_dba_panel {
-	status = "disabled";
-};
-
 /* display boost and inverting boost regulators */
 &labibb {
 	status = "ok";
@@ -94,3 +89,4 @@
 &ibb_regulator {
 	qcom,qpnp-ibb-discharge-resistor = <32>;
 };
+
