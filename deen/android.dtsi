@@ -13,6 +13,14 @@
 &firmware {
 	android {
 		fstab {
+			/delete-node/ vendor;
+		};
+	};
+};
+
+&firmware {
+	android {
+		fstab {
 			vendor {
 				compatible = "android,vendor";
 				dev = "/dev/block/platform/soc/7824900.sdhci/by-name/vendor";

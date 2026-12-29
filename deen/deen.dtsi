@@ -34,6 +34,7 @@
 #include "pmi8950.dtsi"
 #include "regulator.dtsi"
 #include "sensor.dtsi"
+#include "soc.dtsi"
 #include "storage.dtsi"
 #include "thermal.dtsi"
 #include "touchscreen.dtsi"
