@@ -10,6 +10,10 @@
  * GNU General Public License for more details.
  */
 
+/delete-node/ &adv_vreg;
+/delete-node/ &wcd9335;
+/delete-node/ &eldo2_8953;
+
  / {
         aliases {
                 /delete-property/ spi3;
@@ -109,3 +113,7 @@
         pinctrl-names = "default";
         pinctrl-0 = <&uart_console_active>;
 };
+
+/* from the generic msm8953 files, deen has neither HDMI nor a coin cell */
+/delete-node/ &pm8953_coincell;
+/delete-node/ &hdmi_dba;
