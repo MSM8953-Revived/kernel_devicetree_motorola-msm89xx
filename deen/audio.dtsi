@@ -10,26 +10,14 @@
  * GNU General Public License for more details.
  */
 
-/ {
-	qcom,enable-legacy-adsp-hacks;
-};
+#include "../common/audio.dtsi"
 
-	/delete-node/ &wsa881x_i2c_45;
-	/delete-node/ &wsa881x_i2c_f;
-	/delete-node/ &wsa881x_analog_vi_gpio;
-	/delete-node/ &wsa881x_analog_clk_gpio;
-	/delete-node/ &wsa881x_analog_reset_gpio;
-	/delete-node/ &cdc_us_euro_sw;
-	/delete-node/ &ext_codec;
+/delete-node/ &wsa881x_analog_vi_gpio;
 
 &soc {
 	sound {
-		status = "okay";
-		compatible = "qcom,msm8952-audio-codec";
-		qcom,model = "msm8953-snd-card";
 		qcom,msm-hs-micbias-type = "external";
 		qcom,msm-ext-pa = "quaternary";
-		qcom,msm-mbhc-hphl-swh = <1>;
 		qcom,msm-mbhc-gnd-swh = <1>;
 		qcom,msm-micbias2-ext-cap;
 
@@ -43,14 +31,6 @@
 			"AMIC2", "MIC BIAS External2",
 			"AMIC3", "MIC BIAS External";
 
-		/delete-property/ asoc-wsa-codec-names;
-		/delete-property/ asoc-wsa-codec-prefixes;
-		/delete-property/ msm-vdd-wsa-switch-supply;
-		/delete-property/ qcom,msm-vdd-wsa-switch-voltage;
-		/delete-property/ qcom,msm-vdd-wsa-switch-current;
-		/delete-property/ qcom,hdmi-dba-codec-rx;
-		/delete-property/ qcom,cdc-us-euro-gpios;
-		/delete-property/ qcom,cdc-us-eu-gpios;
 		/delete-property/ pinctrl-4;
 		/delete-property/ pinctrl-5;
 		/delete-property/ pinctrl-6;
@@ -131,11 +111,6 @@
 				"msm-dai-q6-dev.32771", "msm-dai-q6-dev.32772",
 				"msm-dai-q6-dev.32773", "msm-dai-q6-dev.32770",
 				"msm-dai-q6-dev.8194", "msm-dai-q6-dev.8195";
-		asoc-codec = <&stub_codec>, <&msm_digital_codec>,
-                                <&pmic_analog_codec>;
-		asoc-codec-names = "msm-stub-codec.1", "msm-dig-codec",
-				"analog-codec";
-
 	};
 
 	cdc_quat_mi2s_gpios: msm_cdc_pinctrl_quat {

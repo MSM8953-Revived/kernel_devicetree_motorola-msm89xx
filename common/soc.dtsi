@@ -10,9 +10,12 @@
  * GNU General Public License for more details.
  */
 
-&firmware {
-	android {
-		/delete-node/ fstab;
-		/delete-node/ vbmeta;
+&qcom_seecom {
+	qcom,appsbl-qseecom-support;
+};
+
+&soc {
+	restart@4ab000 {
+		qcom,force-warm-reboot;
 	};
 };

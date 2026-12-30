@@ -10,12 +10,12 @@
  * GNU General Public License for more details.
  */
 
+#include "../common/regulator.dtsi"
+
 &pm8953_l6 {
-	regulator-always-on;
 	regulator-boot-on;
 };
 
 &pm8953_l10 {
-	regulator-always-on;
 	regulator-boot-on;
 };
