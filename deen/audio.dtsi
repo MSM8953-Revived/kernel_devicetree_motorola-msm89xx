@@ -19,6 +19,8 @@
 	/delete-node/ &wsa881x_analog_vi_gpio;
 	/delete-node/ &wsa881x_analog_clk_gpio;
 	/delete-node/ &wsa881x_analog_reset_gpio;
+	/delete-node/ &cdc_us_euro_sw;
+	/delete-node/ &ext_codec;
 
 &soc {
 	sound {
@@ -48,6 +50,7 @@
 		/delete-property/ qcom,msm-vdd-wsa-switch-current;
 		/delete-property/ qcom,hdmi-dba-codec-rx;
 		/delete-property/ qcom,cdc-us-euro-gpios;
+		/delete-property/ qcom,cdc-us-eu-gpios;
 		/delete-property/ pinctrl-4;
 		/delete-property/ pinctrl-5;
 		/delete-property/ pinctrl-6;
