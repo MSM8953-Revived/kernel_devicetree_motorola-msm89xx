@@ -79,6 +79,21 @@ qcom,mdss-dsi-hbm-off-command = [
 	39 01 00 00 00 00 03 90 DD 0D
 	39 01 00 00 00 00 03 50 5a 2f
 	15 01 00 00 00 00 02 50 00];
+cm,mdss-livedisplay-command-state = "dsi_hs_mode";
+cm,mdss-livedisplay-hbm-on-cmd = [
+	39 01 00 00 00 00 03 50 5A 23
+	39 01 00 00 00 00 03 90 FF 0F
+	39 01 00 00 00 00 03 50 5a 2f
+	15 01 00 00 00 00 02 50 00];
+cm,mdss-livedisplay-hbm-off-cmd = [
+	39 01 00 00 00 00 03 50 5A 23
+	39 01 00 00 00 00 03 90 DD 0D
+	39 01 00 00 00 00 03 50 5a 2f
+	15 01 00 00 00 00 02 50 00];
+cm,mdss-livedisplay-cabc-cmd = [15 01 00 00 00 00 02 55 00];
+cm,mdss-livedisplay-cabc-ui-value = <1>;
+cm,mdss-livedisplay-cabc-image-value = <1>;
+cm,mdss-livedisplay-cabc-video-value = <3>;
 qcom,mdss-dsi-hbm-off-command-state = "dsi_hs_mode";
 qcom,mdss-dsi-hbm-type = "lcd-dcs-wled";
 

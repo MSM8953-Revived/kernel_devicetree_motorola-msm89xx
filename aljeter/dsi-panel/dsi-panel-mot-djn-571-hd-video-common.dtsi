@@ -58,6 +58,13 @@ qcom,mdss-dsi-cabc-dis-command-state = "dsi_hs_mode";
 qcom,mdss-dsi-hbm-on-command = [15 01 00 00 00 00 02 51 FF];
 qcom,mdss-dsi-hbm-on-command-state = "dsi_hs_mode";
 qcom,mdss-dsi-hbm-off-command = [15 01 00 00 00 00 02 51 D5];
+cm,mdss-livedisplay-command-state = "dsi_hs_mode";
+cm,mdss-livedisplay-hbm-on-cmd = [15 01 00 00 00 00 02 51 FF];
+cm,mdss-livedisplay-hbm-off-cmd = [15 01 00 00 00 00 02 51 D5];
+cm,mdss-livedisplay-cabc-cmd = [15 01 00 00 00 00 02 55 00];
+cm,mdss-livedisplay-cabc-ui-value = <1>;
+cm,mdss-livedisplay-cabc-image-value = <1>;
+cm,mdss-livedisplay-cabc-video-value = <3>;
 qcom,mdss-dsi-hbm-off-command-state = "dsi_hs_mode";
 qcom,mdss-dsi-hbm-type = "lcd-dcs-wled";
 
