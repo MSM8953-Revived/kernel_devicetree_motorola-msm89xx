@@ -1,6 +1,4 @@
-&qcom_seecom {
-	qcom,appsbl-qseecom-support;
-};
+#include "../common/soc.dtsi"
 
 &soc {
 
@@ -12,10 +10,6 @@
 	{
 		status = "okay";
 		linux,contiguous-region = <&tzlog_bck_mem>;
-	};
-
-	restart@4ab000 {
-		qcom,force-warm-reboot;
 	};
 
 	wdog: qcom,wdt@b017000 {

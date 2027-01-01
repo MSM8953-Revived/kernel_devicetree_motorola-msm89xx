@@ -12,12 +12,12 @@
 
 #include "qcom/pmi8950.dtsi"
 
-#include "carrier-channel-ids.dtsi"
-#include "dsi-panel/dsi-panel-mot-dummy-qhd-video.dtsi"
-#include "include/moto-mem-reserve.h"
+#include "../common/carrier-channel-ids.dtsi"
+#include "../common/dsi-panel/dsi-panel-mot-dummy-qhd-video.dtsi"
+#include "../common/include/moto-mem-reserve.h"
 
 #include "pinctrl.dtsi"
-#include "android.dtsi"
+#include "../common/android.dtsi"
 #include "audio.dtsi"
 #include "battery.dtsi"
 #include "bus.dtsi"
