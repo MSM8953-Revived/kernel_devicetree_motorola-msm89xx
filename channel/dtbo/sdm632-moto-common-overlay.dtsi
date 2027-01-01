@@ -13,7 +13,7 @@
 
 #include "carrier-channel-ids.dtsi"
 #include "sdm632-moto-pinctrl-overlay.dtsi"
-#include <dt-bindings/moto/moto-mem-reserve.h>
+#include "moto-mem-reserve.h"
 
 &blsp1_uart0 {
 	status = "ok";

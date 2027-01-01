@@ -10,8 +10,8 @@
  * GNU General Public License for more details.
  */
 
-#include "sdm632.dtsi"
-#include "sdm450-pmi632.dtsi"
+#include "../../sdm632.dtsi"
+#include "../../sdm450-pmi632.dtsi"
 
 &soc {
 	spi_7: spi@7af7000 { };

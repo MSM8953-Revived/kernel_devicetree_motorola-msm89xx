@@ -12,7 +12,7 @@
 
 /dts-v1/;
 
-#include "sdm632-moto-base.dtsi"
+#include "base/sdm632-moto-base.dtsi"
 
 &mdss_dsi0 {
 	/delete-property/ vdd-supply;
