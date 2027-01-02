@@ -13,6 +13,8 @@
 
 	status = "okay";
 	qcom,model = "msm8952-snd-card";
+	/* CSVoice, Voice2, VoLTE and VoWLAN have their own DAIs, as on 3.18 */
+	qcom,use-legacy-voice-cpu-dais;
 	qcom,msm-mbhc-hphl-swh = <1>;
 	qcom,msm-mbhc-gnd-swh = <1>;
 	qcom,msm-hs-micbias-type = "internal";
